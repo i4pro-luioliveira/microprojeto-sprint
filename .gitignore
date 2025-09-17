@@ -1,0 +1,36 @@
+# Arquivos de dados das tarefas
+tarefas.json
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Cache do pytest
+.pytest_cache/
+.coverage
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Configurações do IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Variáveis de ambiente sensíveis
+.env
+.env.local
